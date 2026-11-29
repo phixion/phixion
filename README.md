@@ -19,11 +19,11 @@ for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 -->
 <!--START_SECTION:hn-->
-- Nov 28 - [If AI takes every job who will buy things?](https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things)
-- Nov 28 - [Silently degrading the model's capabilities IS sabotage](https://twitter.com/TimSweeneyEpic/status/2126682647862862063)
-- Nov 28 - [Physics Breakthrough Simulator](https://pages.ethanmdavidson.com/ai-physics-breakthrough)
-- Nov 28 - [Google will soon share Android developers' addresses publicly](https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/)
-- Nov 28 - [Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run](https://github.com/RiccardoSottini/AffrescoUI)
+- Nov 29 - [Lua as a Query Language](https://remy.wang/blog/lua-ql.html)
+- Nov 28 - [Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19](https://github.com/Zabaca/peat)
+- Nov 28 - [Leaked Rosstat data reveals 500k Russian war dead](https://en.zona.media/article/2026/11/23/rosstat_leaked)
+- Nov 28 - [PocketBase has moved off GitHub](https://github.com/pocketbase/pocketbase/issues/7872)
+- Nov 28 - [Show HN: Venndetta, daily Venn diagram puzzles about real-world data](https://trost.co/venndetta/)
 <!--END_SECTION:hn-->
 
 <!--
