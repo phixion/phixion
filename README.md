@@ -19,11 +19,11 @@ for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 -->
 <!--START_SECTION:hn-->
-- Nov 30 - [Emulator for Symbolics XL-1200 Lisp machine](https://unya.github.io/xl1200-emu/)
-- Nov 30 - [Sudoku's Hidden Rule](https://cyrusjavan.com/posts/solving-with-uniqueness/)
-- Nov 30 - [Lessons from Charlie Munger's Harvard School Commencement Speech](https://www.umr.io/blog/charlie-munger-harvard-speech)
-- Nov 30 - [Looped Models are Fast Multi-Token Predictors](https://arxiv.org/abs/2611.33896)
-- Nov 30 - [Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4](https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4)
+- Nov 30 - [CrowdGPT – A Collaboratively Trained AI](https://www.crowdgpt.net/)
+- Nov 30 - [Philip Emanuel Weidmann, developer of Heretic, found dead in Bhopal](https://www.thehawk.in/news/states-and-uts/madhya-pradesh/mp-german-it-engineer-found-dead-in-bhopal)
+- Nov 30 - [Quantum Quasi-polynomial algorithms for lattice problems](https://scottaaronson.blog/?p=10405)
+- Nov 30 - [Show HN: Device, a free open-source DAW for Mac, Windows and Linux](https://devicedaw.github.io/)
+- Nov 30 - [Philip Emanuel Weidmann, developer of Heretic, found dead](https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/)
 <!--END_SECTION:hn-->
 
 <!--
