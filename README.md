@@ -19,11 +19,11 @@ for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 -->
 <!--START_SECTION:hn-->
-- Nov 30 - [CrowdGPT – A Collaboratively Trained AI](https://www.crowdgpt.net/)
-- Nov 30 - [Philip Emanuel Weidmann, developer of Heretic, found dead in Bhopal](https://www.thehawk.in/news/states-and-uts/madhya-pradesh/mp-german-it-engineer-found-dead-in-bhopal)
-- Nov 30 - [Quantum Quasi-polynomial algorithms for lattice problems](https://scottaaronson.blog/?p=10405)
-- Nov 30 - [Show HN: Device, a free open-source DAW for Mac, Windows and Linux](https://devicedaw.github.io/)
-- Nov 30 - [Philip Emanuel Weidmann, developer of Heretic, found dead](https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/)
+- Dec 01 - [Micromorts – visualizing your chances of dying doing everyday activities](https://hugo0.com/micromorts)
+- Dec 01 - [Advent of Code 2026](https://adventofcode.com/2026)
+- Dec 01 - [Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad](https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/)
+- Dec 01 - [Squashfs: Fix a lot of AI issues and AI style issues](https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html)
+- Dec 01 - [Baggins End](https://www.bagginsend.net/)
 <!--END_SECTION:hn-->
 
 <!--
