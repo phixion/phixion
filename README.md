@@ -19,11 +19,11 @@ for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 -->
 <!--START_SECTION:hn-->
-- Dec 03 - [Prelude 9B open European model](https://openeurollm.eu/blog/prelude-announcement)
-- Dec 03 - [Rex is now available to everyone](https://www.superlogical.com/updates/rex-available-to-everyone)
-- Dec 03 - [Laravel for COBOL](https://github.com/pihedy/laravel-cobol)
-- Dec 03 - [How Far Behind Are Open-Weight Models?](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html)
-- Dec 03 - [Introducing MiniMax M4](https://github.com/MiniMax-AI/MiniMax-M4)
+- Dec 04 - [An OS with no threads: The Actor Model](https://www.timdbg.com/posts/dbgos-actor-model/)
+- Dec 04 - [How I almost found the eMudhra d=4 Private Key](https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html)
+- Dec 04 - [Avoiding embarrassment is getting expensive](https://tornikeo.com/avoiding-embarrassment/)
+- Dec 04 - [Intellectual Debt After Generative AI](https://www.noemamag.com/intellectual-debt-after-generative-ai/)
+- Dec 04 - [Future of Software Is Open Source](https://bexx.io/post/future-of-software-is-open-source/)
 <!--END_SECTION:hn-->
 
 <!--
