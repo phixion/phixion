@@ -19,11 +19,11 @@ for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 -->
 <!--START_SECTION:hn-->
-- Dec 04 - [C64 3D first person game written in assembly by an LLM](https://github.com/needlestack/lest-c64)
-- Dec 04 - [Measuring model capabilities for pacing the frontier](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier)
-- Dec 04 - [Hafenbaron – an economic simulation in the style of 'Ports of Call'](https://amiga-news.de/en/news/AN-2026-12-00023-EN.html)
-- Dec 04 - [Show HN: Plastic disk force chain simulator](https://forcechains.jkool.dev/)
-- Dec 04 - [Darling: Steam, WebKit and the Road to Mac OS 9](https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/)
+- Dec 05 - [Pipedream Cybersecurity Incident](https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE)
+- Dec 05 - [BetterSPICE is a free, open-source SPICE circuit simulator](https://bspicesim.com/)
+- Dec 05 - [What broke when I enabled PQC for Git and SSH](https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f)
+- Dec 05 - [Caddy: PQC, Disabling 256-bit ECC, Using P-384 Let's Encrypt Cert](https://www.triplebit.org/blog/pqc-2026-caddy/)
+- Dec 05 - [OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]](https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf)
 <!--END_SECTION:hn-->
 
 <!--
