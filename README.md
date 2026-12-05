@@ -19,11 +19,11 @@ for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 -->
 <!--START_SECTION:hn-->
-- Dec 05 - [Pipedream Cybersecurity Incident](https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE)
-- Dec 05 - [BetterSPICE is a free, open-source SPICE circuit simulator](https://bspicesim.com/)
-- Dec 05 - [What broke when I enabled PQC for Git and SSH](https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f)
-- Dec 05 - [Caddy: PQC, Disabling 256-bit ECC, Using P-384 Let's Encrypt Cert](https://www.triplebit.org/blog/pqc-2026-caddy/)
-- Dec 05 - [OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]](https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf)
+- Dec 05 - [Cryptography changes in OpenSSH (in OpenBSD -current)](https://www.undeadly.org/cgi?action=article;sid=20261205121940)
+- Dec 05 - [Mistral Vibe: The coding agent for chonky codebases](https://mistral.ai/products/vibe/)
+- Dec 05 - [AI Cyberattack on the Government of Canada has left defence vulnerable](https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/)
+- Dec 05 - [Pond – A Linux Operating System](https://www.butterfly.so/pond)
+- Dec 05 - [Exercise may increase muscle size primarily by reducing protein breakdown](https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1)
 <!--END_SECTION:hn-->
 
 <!--
