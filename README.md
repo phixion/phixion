@@ -19,11 +19,11 @@ for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 -->
 <!--START_SECTION:hn-->
-- Dec 06 - [Linux 7.3 on a stock 4 MB Macintosh Plus](https://github.com/ActionRetro/nugget-linux)
-- Dec 06 - [Why did DoorDash Win (2025)?](https://www.danhock.co/p/why-did-doordash-win)
-- Dec 06 - [The bitter lesson for agent memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory)
-- Dec 05 - [Secret Elliptic Curveballs](https://www.netmeister.org/blog/curveballs.html)
-- Dec 05 - ["I Know Better Than You": Evaluating Silent Instruction Overrides – 15 Models](https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612)
+- Dec 06 - [Delete the Paper, Beat the Authors: Introducing FrontierCS 2 (Benchmark)](https://bair.berkeley.edu/blog/2026/12/03/fcs2/)
+- Dec 06 - [Intel confirms Hyper-Threading flaw in several CPUs](https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m)
+- Dec 06 - [Minisign 2 Is Here](https://00f.net/2026/12/04/minisign2/)
+- Dec 06 - [WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected](https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812)
+- Dec 06 - [OpenSSH adds support for composite ML-DSA 87 / ECDSA p384](https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94)
 <!--END_SECTION:hn-->
 
 <!--
