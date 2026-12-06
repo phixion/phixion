@@ -19,11 +19,11 @@ for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 -->
 <!--START_SECTION:hn-->
-- Dec 05 - [Cryptography changes in OpenSSH (in OpenBSD -current)](https://www.undeadly.org/cgi?action=article;sid=20261205121940)
-- Dec 05 - [Mistral Vibe: The coding agent for chonky codebases](https://mistral.ai/products/vibe/)
-- Dec 05 - [AI Cyberattack on the Government of Canada has left defence vulnerable](https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/)
-- Dec 05 - [Pond – A Linux Operating System](https://www.butterfly.so/pond)
-- Dec 05 - [Exercise may increase muscle size primarily by reducing protein breakdown](https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1)
+- Dec 06 - [Linux 7.3 on a stock 4 MB Macintosh Plus](https://github.com/ActionRetro/nugget-linux)
+- Dec 06 - [Why did DoorDash Win (2025)?](https://www.danhock.co/p/why-did-doordash-win)
+- Dec 06 - [The bitter lesson for agent memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory)
+- Dec 05 - [Secret Elliptic Curveballs](https://www.netmeister.org/blog/curveballs.html)
+- Dec 05 - ["I Know Better Than You": Evaluating Silent Instruction Overrides – 15 Models](https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612)
 <!--END_SECTION:hn-->
 
 <!--
