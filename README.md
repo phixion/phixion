@@ -19,11 +19,11 @@ for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 -->
 <!--START_SECTION:hn-->
-- Dec 06 - [Delete the Paper, Beat the Authors: Introducing FrontierCS 2 (Benchmark)](https://bair.berkeley.edu/blog/2026/12/03/fcs2/)
-- Dec 06 - [Intel confirms Hyper-Threading flaw in several CPUs](https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m)
-- Dec 06 - [Minisign 2 Is Here](https://00f.net/2026/12/04/minisign2/)
-- Dec 06 - [WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected](https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812)
-- Dec 06 - [OpenSSH adds support for composite ML-DSA 87 / ECDSA p384](https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94)
+- Dec 06 - [Show HN: German Enigma Machine Walkthrough](https://raemond.com/enigma/)
+- Dec 06 - [Lisp machines refuse to stay consigned to the parentheses of history](https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377)
+- Dec 06 - [Open source firmware for MediaTek MT7601U USB WiFi cards](https://github.com/matu6968/open-mt7601u-fw)
+- Dec 06 - [Mainline Linux 7.1 on the $29 Cubie A7Z – Dual 4-Lane ISP and Open NPU](http://allthingsembedded.blogspot.com/2026/12/cubie-a7z-v2-boot-up-on-mainline-linux.html)
+- Dec 06 - [Trump Waived the Pollution Rules at a Texas Plant. It's Spewing Carcinogens](https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html)
 <!--END_SECTION:hn-->
 
 <!--
