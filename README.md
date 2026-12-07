@@ -19,11 +19,11 @@ for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 -->
 <!--START_SECTION:hn-->
-- Dec 06 - [Show HN: German Enigma Machine Walkthrough](https://raemond.com/enigma/)
-- Dec 06 - [Lisp machines refuse to stay consigned to the parentheses of history](https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377)
-- Dec 06 - [Open source firmware for MediaTek MT7601U USB WiFi cards](https://github.com/matu6968/open-mt7601u-fw)
-- Dec 06 - [Mainline Linux 7.1 on the $29 Cubie A7Z – Dual 4-Lane ISP and Open NPU](http://allthingsembedded.blogspot.com/2026/12/cubie-a7z-v2-boot-up-on-mainline-linux.html)
-- Dec 06 - [Trump Waived the Pollution Rules at a Texas Plant. It's Spewing Carcinogens](https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html)
+- Dec 07 - [A dispute over a startup CEO’s $4.6M loan leads to wrongful-termination lawsuit](https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246)
+- Dec 07 - [Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>](https://chetaslua.github.io/pelican-ride/)
+- Dec 07 - [FreeCAD 26.3 released, moving to three releases a year](https://github.com/FreeCAD/FreeCAD/releases/tag/26.3)
+- Dec 07 - [I spent $715 trying to claim the Pangram bounty using the LessWrong corpus](https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the)
+- Dec 07 - [Sovereign Agents: The Pathway to Irreversible Loss of Control](https://www.cnas.org/publications/reports/sovereign-agents)
 <!--END_SECTION:hn-->
 
 <!--
