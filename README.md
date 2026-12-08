@@ -19,11 +19,11 @@ for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 -->
 <!--START_SECTION:hn-->
-- Dec 08 - [Ten years ago I asked HN for help](https://news.ycombinator.com/item?id=50805617)
-- Dec 08 - [Jeveration: A frozen vision-language model –> 512 px image as one decision](https://carol-lyh.github.io/Jeveration/)
-- Dec 08 - [Zeit AI (YC S24) is hiring a product engineer (London)](https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593)
-- Dec 08 - [Neural Deformable Optimizer: a learned iterative solver for cloth simulation](https://zhoujingyu.com/nedo/)
-- Dec 08 - [Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'](https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/)
+- Dec 08 - [After the Lead Detonation in Iowa](https://www.science.org/content/blog-post/after-lead-detonation-iowa)
+- Dec 08 - [Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad](https://web.eecs.umich.edu/~paulgrub/essay.html)
+- Dec 08 - [Vega](https://www.nianticspatial.com/blog/vega)
+- Dec 08 - [Copilot Fusion](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/)
+- Dec 08 - [Updates to our Usage Policy and cyber safeguards for cryptanalysis](https://claude.com/changelog/cyber-safeguards-cryptanalysis)
 <!--END_SECTION:hn-->
 
 <!--
