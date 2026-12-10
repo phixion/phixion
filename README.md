@@ -19,11 +19,11 @@ for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 -->
 <!--START_SECTION:hn-->
-- Dec 09 - [We Are All Playable Characters](https://asteriskmag.com/issues/16/we-are-all-playable-characters)
-- Dec 09 - [The Intel 8087 chip: logarithm algorithms](http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html)
-- Dec 09 - [Kodak Revives Microfilm for Long-Term Records Preservation](https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/)
-- Dec 09 - [Daemonless.io: Over 160 native FreeBSD OCI containers](https://daemonless.io/)
-- Dec 09 - [Building a networking switch ASIC chip](https://essenceia.github.io/projects/expresso/)
+- Dec 10 - [Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)](https://www.fortiguard.com/psirt/FG-IR-26-290)
+- Dec 10 - [Cold Sore Virus Is Now a Leading Suspect in Alzheimer's Disease](https://www.sciencealert.com/common-herpes-virus-linked-to-44-higher-odds-of-alzheimers-major-study-finds)
+- Dec 10 - [Show HN: Canaryfile. Post-quantum E2EE file sending](https://canaryfile.com)
+- Dec 10 - [Nvidia Just Issued a Slew of New Warnings About Problems with Its Business](https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/)
+- Dec 10 - [Free Domainsproject.org Tool – Domain Overview](https://domainsproject.org/tools/overview)
 <!--END_SECTION:hn-->
 
 <!--
