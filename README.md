@@ -19,11 +19,11 @@ for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 -->
 <!--START_SECTION:hn-->
-- Dec 11 - [Don McLean, Singer-Songwriter of "American Pie" and "Vincent," Dies at 81](https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/)
-- Dec 11 - [How to Make Real Pixel Art Games with AI](https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai)
-- Dec 11 - [Is your son an open source AI hacker?](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html)
-- Dec 11 - [Show HN: Underlay, Arch Linux full screen on a Mac without dual booting](https://seg6.space/underlay/)
-- Dec 11 - [US govt and frontier AI labs plotting to kill off open-weight AI models?](https://twitter.com/franzbruckhoff/status/2130839147124519241)
+- Dec 12 - [Raymond Roussel's 1914 novel anticipated the age of digital resurrection](https://blue-continuum.com/the-invention-of-immortality)
+- Dec 12 - [Show HN: AI Era: an open timeline of artificial intelligence since 1700](https://eraofai.org/)
+- Dec 12 - [How Diplomats See the World](https://asteriskmag.com/issues/15/how-diplomats-see-the-world)
+- Dec 11 - [TensorFlow Enters Maintenance Mode](https://developers.googleblog.com/whats-new-in-tensorflow-222/)
+- Dec 11 - [Cosmopolitan v5.0](https://github.com/jart/cosmopolitan/releases/tag/5.0.0)
 <!--END_SECTION:hn-->
 
 <!--
