@@ -19,11 +19,11 @@ for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 -->
 <!--START_SECTION:hn-->
-- Dec 14 - [High Disruption WhatsApp Business API](https://metastatus.com/whatsapp-business-api)
-- Dec 14 - [TortillaGit: TortoiseGit for Everyone!](https://tortillagit.org)
-- Dec 14 - [Young viewers are losing interest in AI-made content](https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/)
-- Dec 14 - [Photographic VR at 30 FPS on a 90 MHz Pentium in 1994](https://colo.to/vtv.html)
-- Dec 14 - [Be sure to clean up your SPF records when moving hosts](https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/)
+- Dec 15 - [Kill Your Darlings: Your Network Edge Needs to Go](https://taggart-tech.com/edge/)
+- Dec 15 - [Haiku Activity and Contract Report, November 2026](https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026)
+- Dec 15 - [Brazil's Nubank will provide an MCP server for AI agents](https://nu-mcp.nubank.com.br/?lang=en)
+- Dec 15 - [Vaught's Conjecture Is False](https://hexagonmath.org/2612.01919v1)
+- Dec 15 - [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/)
 <!--END_SECTION:hn-->
 
 <!--
