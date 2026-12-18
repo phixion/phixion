@@ -19,11 +19,11 @@ for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 -->
 <!--START_SECTION:hn-->
-- Dec 18 - [Formally Verifying Signal's Security at the Machine-Code Level](https://arxiv.org/abs/2612.26424)
-- Dec 18 - [Mathocalypse Tracker](https://defensesindepth.bio/mathocalypse-tracker/)
-- Dec 18 - [Π1: Expanding the Horizon of Physical Autonomy](https://www.pi.website/blog/pi1)
-- Dec 17 - [Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed](https://github.com/FedNazar/KittenRed)
-- Dec 17 - [Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows](https://lukstei.com/dsh-plugins/)
+- Dec 18 - [Using Apple's foundation models in Wolfram Language sessions](https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659)
+- Dec 18 - [Long Live Anna's Archive](https://murugappan.com/long-live-annas-archive/)
+- Dec 18 - [The irony behind Anna's Archive shutdown](https://carette.xyz/posts/money_vs_justice/)
+- Dec 18 - [Ask HN: Should HN have its own /meet page?](https://news.ycombinator.com/item?id=50950472)
+- Dec 18 - [Show HN: Everything Is Shit Now](https://enshittification.peng.ly/)
 <!--END_SECTION:hn-->
 
 <!--
