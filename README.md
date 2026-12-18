@@ -19,11 +19,11 @@ for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 -->
 <!--START_SECTION:hn-->
-- Dec 17 - [Mojo v1.3.0 Release](https://mojolang.org/releases/v1.3.0/)
-- Dec 17 - [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/)
-- Dec 17 - [Ask HN: How should I securely shred documents now?](https://news.ycombinator.com/item?id=50939678)
-- Dec 17 - [1Password autofill leaked name, email and partial card numbers](https://www.terra.security/blog/1leak-1password-autofill-leak)
-- Dec 17 - [Technical analysis of the November 2026 security incident](https://1password.com/blog/security-incident-technical-analysis-nov-2026)
+- Dec 18 - [Formally Verifying Signal's Security at the Machine-Code Level](https://arxiv.org/abs/2612.26424)
+- Dec 18 - [Mathocalypse Tracker](https://defensesindepth.bio/mathocalypse-tracker/)
+- Dec 18 - [Π1: Expanding the Horizon of Physical Autonomy](https://www.pi.website/blog/pi1)
+- Dec 17 - [Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed](https://github.com/FedNazar/KittenRed)
+- Dec 17 - [Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows](https://lukstei.com/dsh-plugins/)
 <!--END_SECTION:hn-->
 
 <!--
