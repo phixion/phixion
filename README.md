@@ -19,11 +19,11 @@ for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 -->
 <!--START_SECTION:hn-->
-- Dec 19 - [Ask HN: How can one help improve open models?](https://news.ycombinator.com/item?id=50960937)
-- Dec 19 - [Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook](https://weirdware.io/aurora/cyberpunk-performance.html)
-- Dec 19 - [Muse Video 2](https://dev.meta.ai/models/muse-video)
-- Dec 18 - [Three bugs in Anthropic's verified Rattle parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/)
-- Dec 18 - [LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels](https://arxiv.org/abs/2612.14168)
+- Dec 19 - [The Wastefulness of Tech](https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/)
+- Dec 19 - [Pwning the Wii: Contentbomb](https://layle.me/posts/contentbomb/)
+- Dec 19 - [Wix refunded my com domain transfer, locked my account, and now claims ownership](https://news.ycombinator.com/item?id=50962809)
+- Dec 19 - [Show HN: ML News – Hacker News for machine learning related content](https://mlnews.fyi/)
+- Dec 19 - [“Reject all” didn’t stop tracking on popular websites where the click worked](https://opendingo.com/research/2026-11-popular-websites)
 <!--END_SECTION:hn-->
 
 <!--
