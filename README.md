@@ -19,11 +19,11 @@ for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 -->
 <!--START_SECTION:hn-->
+- Dec 20 - [An Unneccessary Number of Alphas](https://thejpster.org.uk/blog/blog-2026-12-16/)
+- Dec 20 - [Iskierka – programming language for synthetic data generation](https://github.com/wojfil/iskierka)
+- Dec 20 - [I got a live feed of everyone's Gemini chat titles](https://paul.koeck.dev/writeups/gemini-chat-titles)
 - Dec 20 - [3FS: High Performance Distributed Filesystem](https://github.com/deepseek-ai/3fs)
 - Dec 20 - [A 17 year old macOS bug](https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug)
-- Dec 20 - [Luxir: Open-source, Full-text, vector and faceted search with analytics engine](https://luxir.org/)
-- Dec 20 - [Lode Runner 2099 (now with online vs/coop play)](https://loderunner2099.techpique.com)
-- Dec 20 - [Eating blueberries increases blood flow to brain regions linked to cognition](https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html)
 <!--END_SECTION:hn-->
 
 <!--
