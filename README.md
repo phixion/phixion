@@ -19,11 +19,11 @@ for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 -->
 <!--START_SECTION:hn-->
-- Dec 20 - [A Genetics Firm Said It Recreated Extinct Dire Wolves. What Really  Happened](https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html)
-- Dec 20 - [Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic)
-- Dec 20 - [Cloudflare blocks users who try to avoid being fingerprinted](https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg)
-- Dec 20 - [US found forever chemicals, sewage sludge in milk, beef; downplayed risk](https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388)
-- Dec 20 - [40C3 – Schedule Calendar](https://fahrplan.events.ccc.de/congress/2026/fahrplan/)
+- Dec 20 - [3FS: High Performance Distributed Filesystem](https://github.com/deepseek-ai/3fs)
+- Dec 20 - [A 17 year old macOS bug](https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug)
+- Dec 20 - [Luxir: Open-source, Full-text, vector and faceted search with analytics engine](https://luxir.org/)
+- Dec 20 - [Lode Runner 2099 (now with online vs/coop play)](https://loderunner2099.techpique.com)
+- Dec 20 - [Eating blueberries increases blood flow to brain regions linked to cognition](https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html)
 <!--END_SECTION:hn-->
 
 <!--
