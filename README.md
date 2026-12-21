@@ -19,11 +19,11 @@ for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 -->
 <!--START_SECTION:hn-->
-- Dec 20 - [An Unneccessary Number of Alphas](https://thejpster.org.uk/blog/blog-2026-12-16/)
-- Dec 20 - [Iskierka – programming language for synthetic data generation](https://github.com/wojfil/iskierka)
-- Dec 20 - [I got a live feed of everyone's Gemini chat titles](https://paul.koeck.dev/writeups/gemini-chat-titles)
-- Dec 20 - [3FS: High Performance Distributed Filesystem](https://github.com/deepseek-ai/3fs)
-- Dec 20 - [A 17 year old macOS bug](https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug)
+- Dec 21 - [Multiple Bangladeshi banks suspend digital services to address cyberattack risks](https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661)
+- Dec 21 - [Anthropic designed Rattle to prevent ML research](https://twitter.com/macintogdev/status/2134722652149358923)
+- Dec 21 - [MIT IAP 2027](https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/)
+- Dec 21 - [EY study: 58% employees say checking the output of AI agents takes more effort](https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned)
+- Dec 21 - [OpenAI halts AI experiment after agents begin pursuing own goals](https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/)
 <!--END_SECTION:hn-->
 
 <!--
