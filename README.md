@@ -19,11 +19,11 @@ for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 -->
 <!--START_SECTION:hn-->
-- Dec 22 - [Cwaude's Constitution](https://anthwopic.com/constitution-2026)
-- Dec 22 - [Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS](https://mesmer.tools/free-tools/tts-generator)
-- Dec 22 - [Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you](https://simonwillison.net/2026/Dec/21/claude-5-6/)
-- Dec 21 - [Opus 5.6 blocks any research in number theory and algebraic geometry](https://twitter.com/littmath/status/2135122318204526837)
-- Dec 21 - [Apple Container](https://github.com/apple/container)
+- Dec 22 - [A Little Gift: Inboxctl](https://xlii.space/eng/little-gift-inboxctl/)
+- Dec 22 - [Unofficial My Dacia (Renault) API – auth flow, 96 endpoint templates, CLI](https://github.com/AdamBoulton/dacia-api)
+- Dec 22 - [Astra Refuses to Write Code](https://news.ycombinator.com/item?id=51004152)
+- Dec 22 - [Ask HN: Any way we could have an additional, non-AI frontpage?](https://news.ycombinator.com/item?id=51004044)
+- Dec 22 - [ASML Statement on Match Act](https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act)
 <!--END_SECTION:hn-->
 
 <!--
