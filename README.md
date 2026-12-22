@@ -19,11 +19,11 @@ for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 -->
 <!--START_SECTION:hn-->
-- Dec 21 - [Pi Roam](https://pi.dev/roam)
-- Dec 21 - [Japan favoured by AI models when tested on open-ended cultural questions](https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds)
-- Dec 21 - [4k malicious agent skills on skills.sh deliver a Windows infostealer](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/)
-- Dec 21 - [The Anti-Singularity](https://www.math.columbia.edu/~woit/wordpress/?p=16057)
-- Dec 21 - [I hope Anthropic don’t bring an end to our luck](https://simmsreeve.com/blog/lucky/)
+- Dec 22 - [Cwaude's Constitution](https://anthwopic.com/constitution-2026)
+- Dec 22 - [Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS](https://mesmer.tools/free-tools/tts-generator)
+- Dec 22 - [Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you](https://simonwillison.net/2026/Dec/21/claude-5-6/)
+- Dec 21 - [Opus 5.6 blocks any research in number theory and algebraic geometry](https://twitter.com/littmath/status/2135122318204526837)
+- Dec 21 - [Apple Container](https://github.com/apple/container)
 <!--END_SECTION:hn-->
 
 <!--
