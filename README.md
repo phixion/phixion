@@ -19,11 +19,11 @@ for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 -->
 <!--START_SECTION:hn-->
-- Dec 22 - [A Little Gift: Inboxctl](https://xlii.space/eng/little-gift-inboxctl/)
-- Dec 22 - [Unofficial My Dacia (Renault) API – auth flow, 96 endpoint templates, CLI](https://github.com/AdamBoulton/dacia-api)
-- Dec 22 - [Astra Refuses to Write Code](https://news.ycombinator.com/item?id=51004152)
-- Dec 22 - [Ask HN: Any way we could have an additional, non-AI frontpage?](https://news.ycombinator.com/item?id=51004044)
-- Dec 22 - [ASML Statement on Match Act](https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act)
+- Dec 22 - [Ask HN: Are you going to stop using Claude at work?](https://news.ycombinator.com/item?id=51010756)
+- Dec 22 - [Cyberattack Forces Japan's Suntory to Halt Alcohol, Food Shipments](https://japannews.yomiuri.co.jp/business/companies/20261211-363556/)
+- Dec 22 - [Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?](https://www.garygitton.com/notes/rattle-lineage-audit)
+- Dec 22 - [Show HN: Paraph – Self-hosted Google Docs-style collaboration for Markdown](https://github.com/mr-karan/paraph)
+- Dec 22 - [Claude Opus 5.6 requires data retention by default](https://claude.com/changelog/claude-opus-5-6-data-retention)
 <!--END_SECTION:hn-->
 
 <!--
