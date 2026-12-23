@@ -19,11 +19,11 @@ for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 -->
 <!--START_SECTION:hn-->
-- Dec 23 - [A woman who mapped the moon](https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/)
-- Dec 23 - [I love you, William Morris](https://www.deadlanguagesociety.com/p/i-love-you-william-morris)
-- Dec 22 - [Insectothopter, a tiny robot from the 70s by the CIA](https://www.cia.gov/legacy/museum/artifact/insectothopter/)
-- Dec 22 - [VioletOS: Smartphone operating system built on the seL4 microkernel](https://tellviolet.com/)
-- Dec 22 - [An update on OpenAI's approach to safety cases](https://openai.com/index/openai-safety-cases-update/)
+- Dec 23 - [The PhD System in Mathematics](https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/)
+- Dec 23 - [Ask HN: Will "AI Safety and Guardrails" ultimately lead us to a dystopia?](https://news.ycombinator.com/item?id=51020354)
+- Dec 23 - [Tell HN: Claude Is Stopping My Everything](https://news.ycombinator.com/item?id=51019938)
+- Dec 23 - [Microsoft's 1.4B Buildings](https://tech.marksblogg.com/ms-buildings-2026-11.html)
+- Dec 23 - [Show HN: Elda – Erlang with a simpler syntax and a live-reloading shell](https://github.com/otthe/elda)
 <!--END_SECTION:hn-->
 
 <!--
