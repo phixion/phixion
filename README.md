@@ -19,11 +19,11 @@ for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 -->
 <!--START_SECTION:hn-->
-- Dec 22 - [Ask HN: Are you going to stop using Claude at work?](https://news.ycombinator.com/item?id=51010756)
-- Dec 22 - [Cyberattack Forces Japan's Suntory to Halt Alcohol, Food Shipments](https://japannews.yomiuri.co.jp/business/companies/20261211-363556/)
-- Dec 22 - [Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?](https://www.garygitton.com/notes/rattle-lineage-audit)
-- Dec 22 - [Show HN: Paraph – Self-hosted Google Docs-style collaboration for Markdown](https://github.com/mr-karan/paraph)
-- Dec 22 - [Claude Opus 5.6 requires data retention by default](https://claude.com/changelog/claude-opus-5-6-data-retention)
+- Dec 23 - [A woman who mapped the moon](https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/)
+- Dec 23 - [I love you, William Morris](https://www.deadlanguagesociety.com/p/i-love-you-william-morris)
+- Dec 22 - [Insectothopter, a tiny robot from the 70s by the CIA](https://www.cia.gov/legacy/museum/artifact/insectothopter/)
+- Dec 22 - [VioletOS: Smartphone operating system built on the seL4 microkernel](https://tellviolet.com/)
+- Dec 22 - [An update on OpenAI's approach to safety cases](https://openai.com/index/openai-safety-cases-update/)
 <!--END_SECTION:hn-->
 
 <!--
