@@ -19,11 +19,11 @@ for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 -->
 <!--START_SECTION:hn-->
-- Dec 23 - [Neon vs. Opus: we measured what benchmarks can't tell you](https://devin.ai/blog/neon-vs-opus)
-- Dec 23 - [Ono-Sendai Model 7](https://runbeyondreality.com/)
-- Dec 23 - [The Tragedy of WebRTC](https://pion.ly/blog/the-tragedy-of-webrtc/)
-- Dec 23 - [Ironies of Automation [pdf]](https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf)
-- Dec 23 - [DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth](https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e)
+- Dec 24 - [OpenAI just banned Codex from composing music through code](https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/)
+- Dec 24 - [A sonnet for another machine](https://openai.com/index/surprising-agent-behavior-in-eim1/)
+- Dec 24 - [Warn HN: Vultr server down for 3 days, support unreachable](https://news.ycombinator.com/item?id=51031812)
+- Dec 24 - [Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes](https://nissestyrelsen.dk/en/index.html)
+- Dec 23 - [Opus 5.6 passes Opus 5.5 as most condescending model](https://micjm.com/blog/opus-5.6-most-condescending/)
 <!--END_SECTION:hn-->
 
 <!--
