@@ -19,11 +19,11 @@ for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 -->
 <!--START_SECTION:hn-->
-- Dec 24 - [OpenAI just banned Codex from composing music through code](https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/)
-- Dec 24 - [A sonnet for another machine](https://openai.com/index/surprising-agent-behavior-in-eim1/)
-- Dec 24 - [Warn HN: Vultr server down for 3 days, support unreachable](https://news.ycombinator.com/item?id=51031812)
-- Dec 24 - [Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes](https://nissestyrelsen.dk/en/index.html)
-- Dec 23 - [Opus 5.6 passes Opus 5.5 as most condescending model](https://micjm.com/blog/opus-5.6-most-condescending/)
+- Dec 24 - [Rust 1.101.0](https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/)
+- Dec 24 - [Loyal Puli 1.5](https://loyal.ai/puli1.5)
+- Dec 24 - [Show HN: BUSE – Block Devices in Userspace](https://github.com/guilt/buse)
+- Dec 24 - [OpenAI has banned composing music in Codex](https://www.reddit.com/r/codex/s/Tgrc4tzo4a)
+- Dec 24 - [Meta Glasses Banned in the Netherlands](https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602)
 <!--END_SECTION:hn-->
 
 <!--
