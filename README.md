@@ -19,11 +19,11 @@ for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 -->
 <!--START_SECTION:hn-->
-- Dec 24 - [Roc is sans-io](https://arjunbajaj.com/roc-is-sans-io/)
-- Dec 24 - [OpenAI Codex now refuses to compose original music via MIDI, notation, and code](https://github.com/openai/codex/issues/70477)
-- Dec 24 - [An Ode to Header Files](https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html)
-- Dec 24 - [NitroUI builds native iOS and Android apps with React and TypeScript](https://github.com/margelo/nitro-ui)
-- Dec 24 - [The CIA Station in Mexico: The Last JFK Assassination Records Secrets](https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records)
+- Dec 25 - [Broadcom WPS RCE Exploit to the Askey RTF3505VW (Movistar)](https://github.com/Ionavel/WPSplinter-askey)
+- Dec 25 - [What's New in Ruby 4.1](https://nithinbekal.com/posts/ruby-4-1/)
+- Dec 25 - [Zerotier Data Security Incident](https://status.zerotier.com/posts/details/PEAUZTB)
+- Dec 25 - [Meta's legal exposure for spammy ads isn't going away quickly](https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm)
+- Dec 24 - [Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation](https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/)
 <!--END_SECTION:hn-->
 
 <!--
