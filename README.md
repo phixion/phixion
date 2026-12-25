@@ -19,11 +19,11 @@ for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 -->
 <!--START_SECTION:hn-->
-- Dec 25 - [Broadcom WPS RCE Exploit to the Askey RTF3505VW (Movistar)](https://github.com/Ionavel/WPSplinter-askey)
-- Dec 25 - [What's New in Ruby 4.1](https://nithinbekal.com/posts/ruby-4-1/)
-- Dec 25 - [Zerotier Data Security Incident](https://status.zerotier.com/posts/details/PEAUZTB)
-- Dec 25 - [Meta's legal exposure for spammy ads isn't going away quickly](https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm)
-- Dec 24 - [Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation](https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/)
+- Dec 25 - [Found a backdoor on my NixOS laptop](https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793)
+- Dec 25 - [Coinbase Hack – $80M+ Stolen](https://crypto.news/coinbase-confirms-corporate-funds-theft/)
+- Dec 25 - [Show HN: Swift Native – iOS and Android apps in Swift with hot reload](https://github.com/cl3m/swift-native)
+- Dec 25 - [What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4](https://codewithrails.com/blog/ruby-4-1-whats-new/)
+- Dec 25 - [The Grug Brained Developer](https://grugbrain.dev/)
 <!--END_SECTION:hn-->
 
 <!--
