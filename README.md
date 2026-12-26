@@ -19,11 +19,11 @@ for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 -->
 <!--START_SECTION:hn-->
-- Dec 26 - [One Flipped Bit Sent Russian Missile into Finland](https://100toolkit.com/blog/kh101-finland/)
-- Dec 26 - [Ask HN: Why are phone networks not compromised yet?](https://news.ycombinator.com/item?id=51061126)
-- Dec 26 - [How lab-made lightning is creating cleaner fertiliser](https://www.bbc.com/future/article/20261210-how-lab-made-lightning-is-creating-cleaner-fertiliser-without-fossil-fuels)
-- Dec 26 - [Sale of Meta smart glasses banned in Netherlands](https://www.bbc.com/news/articles/cqdrrd642v36o)
-- Dec 26 - [German voice actors who fear being dubbed out of existence by AI](https://www.bbc.com/news/articles/c3rrr5gdreveo)
+- Dec 26 - [Proxmox VE flaw lets container console users run commands as root on the host](https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root)
+- Dec 26 - [Ask HN: How are you hoping to build a business in the AI era?](https://news.ycombinator.com/item?id=51063812)
+- Dec 26 - [My blog does not have DNSSEC any more](https://www.ralfj.de/blog/2026/12/22/dnssec.html)
+- Dec 26 - [Ask HN: What is with the whole stop reading code posts?](https://news.ycombinator.com/item?id=51063238)
+- Dec 26 - [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)
 <!--END_SECTION:hn-->
 
 <!--
