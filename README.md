@@ -19,11 +19,11 @@ for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 -->
 <!--START_SECTION:hn-->
-- Dec 26 - [Ten years of indie hacking, killed by AI](https://www.coryzue.com/writing/the-end-of-an-era/)
-- Dec 26 - [The Coming Technological Singularity, Vernor Vinge (1993)](https://mindstalk.net/vinge/vinge-sing.html)
-- Dec 26 - [In-browser STM32 bare metal Arduino-like IDE](https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/)
-- Dec 26 - [Thin NbP wires outperform copper in computer chips](https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/)
-- Dec 26 - [Dolphin Progress Release 2612](https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/)
+- Dec 26 - [One Flipped Bit Sent Russian Missile into Finland](https://100toolkit.com/blog/kh101-finland/)
+- Dec 26 - [Ask HN: Why are phone networks not compromised yet?](https://news.ycombinator.com/item?id=51061126)
+- Dec 26 - [How lab-made lightning is creating cleaner fertiliser](https://www.bbc.com/future/article/20261210-how-lab-made-lightning-is-creating-cleaner-fertiliser-without-fossil-fuels)
+- Dec 26 - [Sale of Meta smart glasses banned in Netherlands](https://www.bbc.com/news/articles/cqdrrd642v36o)
+- Dec 26 - [German voice actors who fear being dubbed out of existence by AI](https://www.bbc.com/news/articles/c3rrr5gdreveo)
 <!--END_SECTION:hn-->
 
 <!--
