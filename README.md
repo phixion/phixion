@@ -19,11 +19,11 @@ for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 -->
 <!--START_SECTION:hn-->
-- Dec 27 - [Ask HN: What software is made by humans?](https://news.ycombinator.com/item?id=51073954)
-- Dec 27 - [Tinyapps.org: catalog of <1.44MB software for Windows and Mac](https://tinyapps.org/)
-- Dec 27 - [Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023](https://epoch.ai/data-insights/nvidia-euv-capacity-share)
-- Dec 27 - [Ask HN: What is your favorite deep, elegant, or beautiful explanation?](https://news.ycombinator.com/item?id=51073273)
-- Dec 27 - [New Collision Attacks on SHA-512 (37- and 38-step practical collisions)](https://eprint.iacr.org/2026/3595)
+- Dec 27 - [The Fred Fish Disks: How Amiga Software Really Spread](https://philreichert.org/read/0254-fred-fish-public-domain-ecosystem.html)
+- Dec 27 - [The anime girl blocking bots from websites](https://www.keyspace.blog/p/the-anime-girl-protecting-websites)
+- Dec 27 - [AI debt insurance cost surges to record level](https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de)
+- Dec 27 - [Things AI won't do in 2027](https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027)
+- Dec 27 - [New stool test detects 90% of colorectal cancer cases](https://www.sciencedaily.com/releases/2026/12/261220230524.htm)
 <!--END_SECTION:hn-->
 
 <!--
