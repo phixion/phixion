@@ -19,11 +19,11 @@ for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 -->
 <!--START_SECTION:hn-->
-- Dec 26 - [The Art of the Holzhausen](https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html)
-- Dec 26 - [Ask HN: Is your 3D printer worth the time and money for you?](https://news.ycombinator.com/item?id=51067585)
-- Dec 26 - [State of Obsidian 2026](https://obsidian.md/2026/)
-- Dec 26 - [Reflections on Gandhi (1949)](https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/)
-- Dec 26 - [Is buffer overflow detection already clean in Qwen3-32B?](https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b)
+- Dec 27 - [New Model Decay](https://jeremycai.com/writing/new-model-decay)
+- Dec 27 - [Parrot – Find tests that pass without testing anything](https://github.com/ghassan-gaidi/parrot)
+- Dec 27 - [Dither is a programming language for creative coding](https://dither-lang.netlify.app/)
+- Dec 27 - [Meta-Review Identifies What Works and What Doesn't, to Reduce Crime and Violence](https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and)
+- Dec 27 - [Ask HN: How Would AI Smell?](https://news.ycombinator.com/item?id=51069669)
 <!--END_SECTION:hn-->
 
 <!--
