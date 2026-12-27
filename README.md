@@ -19,11 +19,11 @@ for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 -->
 <!--START_SECTION:hn-->
-- Dec 27 - [New Model Decay](https://jeremycai.com/writing/new-model-decay)
-- Dec 27 - [Parrot – Find tests that pass without testing anything](https://github.com/ghassan-gaidi/parrot)
-- Dec 27 - [Dither is a programming language for creative coding](https://dither-lang.netlify.app/)
-- Dec 27 - [Meta-Review Identifies What Works and What Doesn't, to Reduce Crime and Violence](https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and)
-- Dec 27 - [Ask HN: How Would AI Smell?](https://news.ycombinator.com/item?id=51069669)
+- Dec 27 - [Ask HN: What software is made by humans?](https://news.ycombinator.com/item?id=51073954)
+- Dec 27 - [Tinyapps.org: catalog of <1.44MB software for Windows and Mac](https://tinyapps.org/)
+- Dec 27 - [Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023](https://epoch.ai/data-insights/nvidia-euv-capacity-share)
+- Dec 27 - [Ask HN: What is your favorite deep, elegant, or beautiful explanation?](https://news.ycombinator.com/item?id=51073273)
+- Dec 27 - [New Collision Attacks on SHA-512 (37- and 38-step practical collisions)](https://eprint.iacr.org/2026/3595)
 <!--END_SECTION:hn-->
 
 <!--
