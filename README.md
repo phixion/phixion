@@ -19,11 +19,11 @@ for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 -->
 <!--START_SECTION:hn-->
-- Dec 27 - [The Fred Fish Disks: How Amiga Software Really Spread](https://philreichert.org/read/0254-fred-fish-public-domain-ecosystem.html)
-- Dec 27 - [The anime girl blocking bots from websites](https://www.keyspace.blog/p/the-anime-girl-protecting-websites)
-- Dec 27 - [AI debt insurance cost surges to record level](https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de)
-- Dec 27 - [Things AI won't do in 2027](https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027)
-- Dec 27 - [New stool test detects 90% of colorectal cancer cases](https://www.sciencedaily.com/releases/2026/12/261220230524.htm)
+- Dec 28 - [University of Arizona Systems Down After Cybersecurity Incident](https://it.arizona.edu/incident)
+- Dec 28 - [Show HN: Multiplayer ADE for Teams Alignment](https://chord.xerus.ai)
+- Dec 28 - [Claude Desktop for Windows device checks: An analysis of Umber Finch](https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md)
+- Dec 28 - [Writing Leads to Thinking](https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/)
+- Dec 28 - [My Little Software Factory](https://obryant.dev/p/little-software-factory/)
 <!--END_SECTION:hn-->
 
 <!--
