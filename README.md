@@ -6,11 +6,11 @@
 for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 -->
 <!--START_SECTION:haveibeenpwnd-->
+- Dec 28 - [Leaked.cx - 327,296 breached accounts](https://haveibeenpwned.com/Breach/LeakedCx)
+- Dec 28 - [Mouvement Réformateur - 57,678 breached accounts](https://haveibeenpwned.com/Breach/MR)
 - Dec 24 - [CCIJP - 84,944 breached accounts](https://haveibeenpwned.com/Breach/CCIJP)
 - Dec 23 - [Stanley Black & Decker - 4,571,203 breached accounts](https://haveibeenpwned.com/Breach/StanleyBlackAndDecker)
 - Dec 20 - [Nestlé - 1,048,287 breached accounts](https://haveibeenpwned.com/Breach/Nestle)
-- Dec 12 - [Fnatic - 269,727 breached accounts](https://haveibeenpwned.com/Breach/Fnatic)
-- Dec 10 - [BreachForums (breached.st) - 330,428 breached accounts](https://haveibeenpwned.com/Breach/BreachForumsBreachedSt)
 <!--END_SECTION:haveibeenpwnd-->
 
 ## hn
@@ -19,11 +19,11 @@ for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 -->
 <!--START_SECTION:hn-->
-- Dec 28 - [University of Arizona Systems Down After Cybersecurity Incident](https://it.arizona.edu/incident)
-- Dec 28 - [Show HN: Multiplayer ADE for Teams Alignment](https://chord.xerus.ai)
-- Dec 28 - [Claude Desktop for Windows device checks: An analysis of Umber Finch](https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md)
-- Dec 28 - [Writing Leads to Thinking](https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/)
-- Dec 28 - [My Little Software Factory](https://obryant.dev/p/little-software-factory/)
+- Dec 28 - [Mistral AI discloses breach, asks users to rotate credentials](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/)
+- Dec 28 - [File descriptors with strings attached](https://lwn.net/SubscriberLink/1114754/3bfddc26bdba67ac/)
+- Dec 28 - [Major breach of Ansible's official registry](https://lava.security/blog/ansible-galaxy-compromise)
+- Dec 28 - [Claymation with Three.js](https://github.com/fournarin/claymation)
+- Dec 28 - [Geoffrey Hinton wants open weights banned](https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban)
 <!--END_SECTION:hn-->
 
 <!--
