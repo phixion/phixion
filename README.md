@@ -19,11 +19,11 @@ for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 -->
 <!--START_SECTION:hn-->
-- Dec 30 - [Debunking the cats vs. snakes response time myth](https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/)
-- Dec 30 - [Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]](https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color)
-- Dec 30 - [Show HN: Websites that closed for the holidays for security reasons](https://www.adriankrebs.ch/blog/holiday-shutdowns/)
-- Dec 30 - [A fast, formally verified, and trustworthy Wasm compiler](https://arxiv.org/abs/2612.42643)
-- Dec 30 - [Beating Neural Nets with Code](https://trinkle23897.github.io/beating-neural-nets/)
+- Dec 30 - [Nobody asked for this AI future](https://www.natesilver.net/p/nobody-asked-for-this-ai-future)
+- Dec 30 - [RSS is the best social media network/platform/protocol, here's why](https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html)
+- Dec 30 - [Terminal Graphics Kit](https://www.tgk.dev/)
+- Dec 30 - [Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean](https://massr.net/maths/two-synthetic-rh/)
+- Dec 30 - [Past Imperfect: The art of telling the full story](https://yalereview.org/article/yiyun-li-past-imperfect)
 <!--END_SECTION:hn-->
 
 <!--
