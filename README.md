@@ -19,11 +19,11 @@ for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 -->
 <!--START_SECTION:hn-->
-- Dec 30 - [Nobody asked for this AI future](https://www.natesilver.net/p/nobody-asked-for-this-ai-future)
-- Dec 30 - [RSS is the best social media network/platform/protocol, here's why](https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html)
-- Dec 30 - [Terminal Graphics Kit](https://www.tgk.dev/)
-- Dec 30 - [Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean](https://massr.net/maths/two-synthetic-rh/)
-- Dec 30 - [Past Imperfect: The art of telling the full story](https://yalereview.org/article/yiyun-li-past-imperfect)
+- Dec 31 - [Request Your Claude Data](https://declauding.org/)
+- Dec 31 - [We live in a poorly written sci-fi movie](https://galshaya.com/sci-fi)
+- Dec 31 - [Computer, Please](https://computerplease.dev/)
+- Dec 31 - [Anthropic replaced the spyware Umber Finch with another: Glistening Summit](https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/)
+- Dec 30 - [How to install Anubis on SteamOS](https://xeiaso.net/blog/2026/anubis-steam-deck/)
 <!--END_SECTION:hn-->
 
 <!--
