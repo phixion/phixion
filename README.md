@@ -19,11 +19,11 @@ for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 -->
 <!--START_SECTION:hn-->
-- Dec 31 - [Request Your Claude Data](https://declauding.org/)
-- Dec 31 - [We live in a poorly written sci-fi movie](https://galshaya.com/sci-fi)
-- Dec 31 - [Computer, Please](https://computerplease.dev/)
-- Dec 31 - [Anthropic replaced the spyware Umber Finch with another: Glistening Summit](https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/)
-- Dec 30 - [How to install Anubis on SteamOS](https://xeiaso.net/blog/2026/anubis-steam-deck/)
+- Dec 31 - [OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History](https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/)
+- Dec 31 - [Titanium Cutting Boards Tested – Worst for Knife Dulling](https://prudentreviews.com/titanium-stainless-steel-cutting-boards-review/)
+- Dec 31 - [ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass)
+- Dec 31 - [Niri 26.12 Released](https://lwn.net/Articles/1117144/)
+- Dec 31 - [Home Assistant, beyond the light switch](https://dr-knz.net/ha/)
 <!--END_SECTION:hn-->
 
 <!--
