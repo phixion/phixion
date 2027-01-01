@@ -19,11 +19,11 @@ for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 -->
 <!--START_SECTION:hn-->
-- Jan 01 - [Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling](https://github.com/ianchitdas/Cadence)
-- Jan 01 - [A toy phone sold on Amazon had a hidden program in it to check in and send texts](https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home)
-- Jan 01 - [Codex Desktop sends raw Git diffs to analytics with analytics disabled](https://github.com/openai/codex/issues/71902)
-- Jan 01 - [Dow dumped record amount of likely cancer-causing toxin into Mississippi River](https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/)
-- Jan 01 - [The Joy of Kintsugi](https://www.autodidacts.io/the-joy-of-kintsugi/)
+- Jan 01 - [Helios (YC F26) Is Hiring a Founding Engineer in Boston](https://www.heliosinc.ai/engineer)
+- Jan 01 - [Detecting speech without AI in just 18 KiB of C](https://arxiv.org/abs/2612.49265)
+- Jan 01 - [Math Skill Trees](https://mathy.game/skill-trees)
+- Jan 01 - [Fifty EPUB files of materials entering public domain incl. 1931 Joy of Cooking](https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/)
+- Jan 01 - [Fil-C's Legacy Capability Models](https://fil-c.org/legacy_capability_models)
 <!--END_SECTION:hn-->
 
 <!--
