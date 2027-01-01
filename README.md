@@ -19,11 +19,11 @@ for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 -->
 <!--START_SECTION:hn-->
-- Jan 01 - [Wriston, Havelock, and the Return of Orality](https://nealstephenson.substack.com/p/wriston-havelock-and-the-return-of)
-- Jan 01 - [Unkernel](https://simonwillison.net/2026/Dec/31/unkernel/)
-- Jan 01 - [The $25B Eigenvector [pdf]](https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf)
-- Dec 31 - [What Do People Do All Day?](https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/)
-- Dec 31 - [Grok 5 and River-1-Base](https://simonwillison.net/2026/Dec/31/grok-5-river-1/)
+- Jan 01 - [Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling](https://github.com/ianchitdas/Cadence)
+- Jan 01 - [A toy phone sold on Amazon had a hidden program in it to check in and send texts](https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home)
+- Jan 01 - [Codex Desktop sends raw Git diffs to analytics with analytics disabled](https://github.com/openai/codex/issues/71902)
+- Jan 01 - [Dow dumped record amount of likely cancer-causing toxin into Mississippi River](https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/)
+- Jan 01 - [The Joy of Kintsugi](https://www.autodidacts.io/the-joy-of-kintsugi/)
 <!--END_SECTION:hn-->
 
 <!--
