@@ -19,11 +19,11 @@ for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 -->
 <!--START_SECTION:hn-->
-- Dec 31 - [OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History](https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/)
-- Dec 31 - [Titanium Cutting Boards Tested – Worst for Knife Dulling](https://prudentreviews.com/titanium-stainless-steel-cutting-boards-review/)
-- Dec 31 - [ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass)
-- Dec 31 - [Niri 26.12 Released](https://lwn.net/Articles/1117144/)
-- Dec 31 - [Home Assistant, beyond the light switch](https://dr-knz.net/ha/)
+- Jan 01 - [Wriston, Havelock, and the Return of Orality](https://nealstephenson.substack.com/p/wriston-havelock-and-the-return-of)
+- Jan 01 - [Unkernel](https://simonwillison.net/2026/Dec/31/unkernel/)
+- Jan 01 - [The $25B Eigenvector [pdf]](https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf)
+- Dec 31 - [What Do People Do All Day?](https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/)
+- Dec 31 - [Grok 5 and River-1-Base](https://simonwillison.net/2026/Dec/31/grok-5-river-1/)
 <!--END_SECTION:hn-->
 
 <!--
