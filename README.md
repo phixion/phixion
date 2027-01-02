@@ -19,11 +19,11 @@ for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 for https://github.com/phixion/phixion/blob/main/.github/workflows/feeds.yml
 -->
 <!--START_SECTION:hn-->
-- Jan 01 - [Helios (YC F26) Is Hiring a Founding Engineer in Boston](https://www.heliosinc.ai/engineer)
-- Jan 01 - [Detecting speech without AI in just 18 KiB of C](https://arxiv.org/abs/2612.49265)
-- Jan 01 - [Math Skill Trees](https://mathy.game/skill-trees)
-- Jan 01 - [Fifty EPUB files of materials entering public domain incl. 1931 Joy of Cooking](https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/)
-- Jan 01 - [Fil-C's Legacy Capability Models](https://fil-c.org/legacy_capability_models)
+- Jan 02 - [Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]](https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf)
+- Jan 02 - [StarCraft Ghost Full Game Restored (Mostly)](https://ghost.hack.build)
+- Jan 02 - [Stewart Brand has died](https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html)
+- Jan 02 - [174 new Polymarket accounts bet 18.6x normal before the Iran strike](https://www.petervijeh.com/projects/iran-strike)
+- Jan 02 - [2026 in LLMs: The year of tools in a loop](https://simonwillison.net/2027/Jan/1/2026-in-llms/)
 <!--END_SECTION:hn-->
 
 <!--
